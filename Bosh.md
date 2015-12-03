@@ -16,4 +16,4 @@ Cloud 환경의 VM deploy/managing 및 Software 배포 오픈소스 platform
 
 –Bosh는 IaaS 상의 instance(VM)들을 Stemcell을 통해 deploy 수행
 
-# CF는 컴포넌트들이 독립적이고 확장적인 구조이기 때문에 bosh를 통해 중앙에서 설치/관리/운영
+CF는 컴포넌트들이 독립적이고 확장적인 구조이기 때문에 bosh를 통해 중앙에서 설치/관리/운영
