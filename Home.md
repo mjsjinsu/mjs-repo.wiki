@@ -26,12 +26,12 @@ o Scalability(확장성)
   - 각 컴포넌트들이 독립적으로 구성 -> 빠른 확장성에 용이
 
 ## Effect
-1) Application Platform 및 관리시스템 도입
+o Application Platform 및 관리시스템 도입
  - Cloud 환경에서의 애플리케이션을 효율적으로 개발·배포·관리(CICD)
 
-2) 빠른 인프라 확장성
+o 빠른 인프라 확장성
  - 개발 환경의 Re-build 없이 손쉬운 어플리케이션 배포
 
-3) 개발자의 요구 만족
+o 개발자의 요구 만족
  - VM Provisioing의 목적이 아닌 Application 개발의 Focus 
        -> 프로젝트의 생명주기 동안 반복적인 개발/배포
