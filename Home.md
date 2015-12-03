@@ -10,6 +10,7 @@ o 신속한 Business를 위한 Application 중심의 Cloud Infra 필요 대두
 
 ### CloudFoundry
 o Open source PaaS platform 
+
 o 어플리케이션의 배포/운영을 간소화하기 위한 PaaS Platform
 
 ### Capability
