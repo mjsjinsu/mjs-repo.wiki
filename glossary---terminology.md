@@ -32,3 +32,7 @@
 
 #bosh-init
 * Director를 생성하고 관리하기 위한 binary(tool)
+
+#Canary
+* other instance
+Canary instances are instances updated before other instances. Any update error in a canary instance causes the deployment to stop. Since only canaries are affected before an update stops, problem packages or jobs are prevented from taking over all job instances.
