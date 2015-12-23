@@ -14,8 +14,7 @@ spiff is a command line tool and declarative YAML templating system, specially d
 ./generate_deployment_manifest aws templates/sample_stubs/cf-mysql-aws-stub.yml > cf-mysql-aws.yml
 
 ***
-
-if [ "$infrastructure" != "aws" ] && \
+`if [ "$infrastructure" != "aws" ] && \
     [ "$infrastructure" != "openstack" ] && \
     [ "$infrastructure" != "warden" ] && \
     [ "$infrastructure" != "vsphere" ] ; then
@@ -32,6 +31,7 @@ spiff merge \
   "${templates}/cf-properties.yml" \
   "${templates}/cf-infrastructure-${infrastructure}.yml" \
   "$@"
+`
 
 
 
