@@ -1,0 +1,13 @@
+CloudFoundry 의 API 호출 방법
+1. API 호출
+* 일반적으로 cf cli를 통해 api 호출한다 
+
+* org 출력 
+
+`# cf curl /v2/organizations
+	
+* org 별 메모리 사용
+
+`# cf curl /v2/organizations | jq -r '.resources[].metadata.url' | xargs -I %s cf curl %s/memory_usage`
+	
+`# cf curl /v2/organizations | jq -r '.resources[].metadata.url' | xargs -I %s cf curl %s/memory_usage | jq -s 'reduce .[].memory_usage_in_mb as $item (0; . + $item)'`
