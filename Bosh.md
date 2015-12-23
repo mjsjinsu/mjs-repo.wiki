@@ -1,9 +1,7 @@
 # Bosh 
 
-ENG Ver) 
+정의
 * _BOSH was developed to deploy Cloud Foundry PaaS, it can also be used to deploy almost any other software (Hadoop, for instance)_
-
-KOR Ver)
 * _Cloud 환경의 VM deploy/managing 및 Software 배포 오픈소스 platform_
 
 bosh를 통해 다량의 VM을 deploy하고 software를 provisioning
