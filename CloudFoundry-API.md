@@ -1,6 +1,7 @@
 CloudFoundry 의 API 호출 방법
 1. API 호출
-* 일반적으로 cf cli를 통해 api 호출한다 
+* 일반적으로 cf login 이후에 cf cli를 통해 api 호출한다 
+* cf login /v2/command 형식
 
 * org 출력 
 
